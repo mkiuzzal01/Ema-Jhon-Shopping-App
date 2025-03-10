@@ -32,4 +32,13 @@ const getShoppingCart = () => {
     return shoppingCart;
 }
 
-export { addToDb, removeFromDb, getShoppingCart };
+const deleteShoppingCart = () => {
+    localStorage.removeItem('shopping-cart');
+}
+
+export {
+    addToDb,
+    removeFromDb,
+    getShoppingCart,
+    deleteShoppingCart
+}
