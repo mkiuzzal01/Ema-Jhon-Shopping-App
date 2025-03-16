@@ -15,7 +15,23 @@ const cartProductsLoader = async () => {
     
     const products = await loadedProducts.json();
 
+    const savedCart = [];
 
-    return products;
+    for (const id in storedCart) {
+        const addedProduct = products.find(pd => pd._id === id);
+        if (addedProduct) {
+            const quantity = storedCart[id];
+            addedProduct.quantity = quantity;
+            savedCart.push(addedProduct);
+        }
+    }
+
+    // if you need to send two things
+    // return [products, savedCart]
+    // another options
+    // return { products, cart: savedCart }
+
+    return savedCart;
 }
+
 export default cartProductsLoader;
