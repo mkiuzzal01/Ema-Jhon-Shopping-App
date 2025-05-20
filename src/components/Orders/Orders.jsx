@@ -21,7 +21,29 @@ const Orders = () => {
         deleteShoppingCart();
     }
 
-
-    return <div className='shop-container'></div>;
+    return (
+        <div className='shop-container'>
+            <div className='review-container'>
+                {
+                    cart.map(product => <ReviewItem
+                        key={product._id}
+                        product={product}
+                        handleRemoveFromCart={handleRemoveFromCart}
+                    ></ReviewItem>)
+                }
+            </div>
+            <div className='cart-container'>
+                <Cart
+                    cart={cart}
+                    handleClearCart={handleClearCart}
+                >
+                    <Link className='proceed-link' to="/checkout">
+                        <button className='btn-proceed'>Proceed Checkout</button>
+                    </Link>
+                </Cart>
+            </div>
+        </div>
+    );
 };
+
 export default Orders;
