@@ -78,6 +78,16 @@ const Shop = () => {
     }
 
     const handleClearCart = () => {
+        setCart([]);
+        deleteShoppingCart();
+    }
+
+    const handleItemPerPage = (e)=>{
+        const value = parseInt(e.target.value);
+        setItemPerPage(value);
+        setCurrentPage(0)
+    }
+
 
     return <div className='shop-container'></div>;
 };
