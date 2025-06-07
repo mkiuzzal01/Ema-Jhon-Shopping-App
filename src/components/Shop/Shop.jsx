@@ -88,6 +88,18 @@ const Shop = () => {
         setCurrentPage(0)
     }
 
+    const handlePrev = ()=>{
+        if(currentPage>0){
+            setCurrentPage(currentPage -1);
+        }
+    }
+    const handleNext = ()=>{
+
+        if(currentPage < pages.length - 1){
+            setCurrentPage(currentPage + 1);
+        }
+    }
+    return (
 
     return <div className='shop-container'></div>;
 };
