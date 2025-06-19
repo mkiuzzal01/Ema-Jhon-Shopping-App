@@ -123,7 +123,23 @@ const Shop = () => {
             <div className='pagination'>
             <p>Current Page: {currentPage} </p>
             <button onClick={handlePrev}>Prev</button>
+                {
+                    pages.map(page=> <button 
+                        className={currentPage === page ? 'currentPage' : undefined}
+                        key={page}
+                        onClick={()=>setCurrentPage(page)}
+                    >{page}</button>)
+                }
+                <button onClick={handleNext}>Next</button>
+                <select value={itemPerPage} onChange={handleItemPerPage}  name="" id="">
+                    <option value="5">5</option>
+                    <option value="10">10</option>
+                    <option value="20">20</option>
+                    <option value="50">50</option>
+                </select>
+            </div>
         </div>
     );
 };
+
 export default Shop;
