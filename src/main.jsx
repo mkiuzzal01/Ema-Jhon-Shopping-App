@@ -26,6 +26,20 @@ const router = createBrowserRouter([
       },
       {
         path: 'orders',
+        element: <Orders></Orders>,
+        loader: cartProductsLoader
+      },
+      {
+        path: 'inventory',
+        element: <Inventory></Inventory>
+      },
+      {
+        path:'checkout',
+        element: <Checkout></Checkout>
+      },
+      {
+        path: 'login',
+        element: <Login></Login>
+      }
     ]
   }
-])
