@@ -6,3 +6,6 @@ A React, Vite, and React Router e-commerce storefront featuring paginated produc
 - Paginated product listing (`/products`, `/productsCount`) with configurable page size (`5`, `10`, `20`, `50`)
 - Add to Cart, Clear Cart, and Order Summary tax/shipping calculations
 - Orders review route powered by `cartProductsLoader` (`POST /productsById`) and `localStorage` (`fakedb.js`)
+
+## Tech Stack
+- React 18, Vite, React Router v6, FontAwesome
