@@ -9,3 +9,8 @@ A React, Vite, and React Router e-commerce storefront featuring paginated produc
 
 ## Tech Stack
 - React 18, Vite, React Router v6, FontAwesome
+
+## Routes
+- `/` — Paginated Shop catalog and Order Summary
+- `/orders` — Saved cart items review and item removal
+- `/inventory`, `/checkout`, `/login` — Placeholder views
