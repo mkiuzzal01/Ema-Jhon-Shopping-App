@@ -14,3 +14,9 @@ A React, Vite, and React Router e-commerce storefront featuring paginated produc
 - `/` — Paginated Shop catalog and Order Summary
 - `/orders` — Saved cart items review and item removal
 - `/inventory`, `/checkout`, `/login` — Placeholder views
+
+## Run Locally
+```bash
+npm install
+npm run dev
+```
